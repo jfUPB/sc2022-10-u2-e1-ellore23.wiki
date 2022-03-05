@@ -1,5 +1,7 @@
 Welcome to the sc2022-10-u2-e1-ellore23 wiki!
 
+**Resolución del problema**
+
 Explicación getArray:
 
 Para la función de getArray, declaré una variable local size para guardar el dato del tamaño del arreglo que digite el usuario,sin embargo el dato que introducía el usuario tiene dos inconvenientes, el primero es que es en código ASCII y el segundo es que también introduce el caracter enter.
